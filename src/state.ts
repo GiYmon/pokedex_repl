@@ -1,4 +1,4 @@
-import { createInterface, type Interface } from "node:readline"
+import { createInterface, type Interface } from "node:readline";
 import { getCommands } from "./command/commands.js";
 
 export type CLICommand = {
@@ -22,5 +22,5 @@ export function initState(): State {
   return {
     readline: readline,
     commands: getCommands(),
-   };
+  };
 }

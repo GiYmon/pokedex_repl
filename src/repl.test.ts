@@ -1,7 +1,6 @@
 import { cleanInput } from "./repl.js";
 import { describe, expect, test } from "vitest";
 
-
 describe.each([
   {
     input: "  hello  world  ",
@@ -14,7 +13,7 @@ describe.each([
   {
     input: "    ChAriZard     Blastoise  Venusaur   ",
     expected: ["charizard", "blastoise", "venusaur"],
-  }
+  },
 ])("cleanInput($input)", ({ input, expected }) => {
   test(`Expected: ${expected}`, () => {
     const actual = cleanInput(input);
