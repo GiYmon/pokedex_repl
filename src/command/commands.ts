@@ -1,8 +1,7 @@
 import { exit } from "./exit.js";
 import { help } from "./help.js";
 
-import type { CLICommand } from "./command.js";
-
+import type { CLICommand } from "../state.js";
 
 export function getCommands(): Record<string, CLICommand> {
   return {
