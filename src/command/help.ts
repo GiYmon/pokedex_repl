@@ -1,6 +1,6 @@
 import type { State } from "../state.js";
 
-export function help(state: State) {
+export async function help(state: State) {
   console.log();
   console.log("Welcome to the Pokedex!");
   console.log("Usage:");

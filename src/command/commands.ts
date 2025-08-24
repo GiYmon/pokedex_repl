@@ -1,5 +1,6 @@
 import { exit } from "./exit.js";
 import { help } from "./help.js";
+import { mapForward, mapBackward } from "./map.js";
 
 import type { CLICommand } from "../state.js";
 
@@ -14,6 +15,16 @@ export function getCommands(): Record<string, CLICommand> {
       name: "exit",
       description: "Exits the pokedex",
       callback: exit,
+    },
+    map: {
+      name: "map",
+      description: "Get the next page of locations",
+      callback: mapForward,
+    },
+    mapb: {
+      name: "mapb",
+      description: "Get the previous page of locations",
+      callback: mapBackward,
     },
   };
 }
