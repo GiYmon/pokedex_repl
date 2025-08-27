@@ -16,7 +16,7 @@ export type State = {
   previousLocationURL: string;
 };
 
-export function initState(): State {
+export function initState(cacheInterval: number): State {
   const readline = createInterface({
     input: process.stdin,
     output: process.stdout,
@@ -26,7 +26,7 @@ export function initState(): State {
   return {
     readline: readline,
     commands: getCommands(),
-    pokeApi: new PokeAPI(),
+    pokeApi: new PokeAPI(cacheInterval),
     nextLocationURL: "",
     previousLocationURL: "",
   };
