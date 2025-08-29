@@ -6,6 +6,7 @@ import { catchPokemon } from "./catch.js";
 import { inspectPokemon } from "./inspect.js";
 
 import type { CLICommand } from "../state.js";
+import { listCaughtPokemon } from "./pokedex.js";
 
 export function getCommands(): Record<string, CLICommand> {
   return {
@@ -43,6 +44,11 @@ export function getCommands(): Record<string, CLICommand> {
       name: "inspect <pokemon_name>",
       description: "View details about a caught Pokémon",
       callback: inspectPokemon,
+    },
+    pokedex: {
+      name: "pokedex",
+      description: "List all caught Pokémon",
+      callback: listCaughtPokemon,
     },
   };
 }
