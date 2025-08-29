@@ -3,6 +3,7 @@ import { help } from "./help.js";
 import { mapForward, mapBackward } from "./map.js";
 import { exploreLocation } from "./explore.js";
 import { catchPokemon } from "./catch.js";
+import { inspectPokemon } from "./inspect.js";
 
 import type { CLICommand } from "../state.js";
 
@@ -37,6 +38,11 @@ export function getCommands(): Record<string, CLICommand> {
       name: "catch <pokemon_name>",
       description: "Attempt to catch a Pokémon",
       callback: catchPokemon,
+    },
+    inspect: {
+      name: "inspect <pokemon_name>",
+      description: "View details about a caught Pokémon",
+      callback: inspectPokemon,
     },
   };
 }
